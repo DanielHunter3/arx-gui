@@ -1,0 +1,5 @@
+*.h linguist-language=c
+*.c linguist-language=c
+
+*.hpp linguist-language=cpp
+*.cpp linguist-language=cpp
