@@ -7,10 +7,16 @@ qt_standard_project_setup()
 
 qt_add_executable(arx-gui
     WIN32 MACOSX_BUNDLE
-    main.cpp
-    mainwindow.cpp
-    mainwindow.h
-    mainwindow.ui
+    source/main.cpp
+    source/mainwindow.cpp
+    header/mainwindow.h
+    forms/mainwindow.ui
+)
+
+target_include_directories(arx-gui PRIVATE header)
+
+set_target_properties(arx-gui PROPERTIES
+    AUTOUIC_SEARCH_PATHS "forms"
 )
 
 target_link_libraries(arx-gui
